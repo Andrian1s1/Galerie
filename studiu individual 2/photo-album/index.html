@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Album Foto — Elegant</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="brand">Albumul Meu</div>
+        <nav class="nav">
+            <button id="menuBtn" class="menu-btn">Meniu ▾</button>
+            <ul id="menu" class="menu">
+                <li><a href="#album" class="menu-link">Album</a></li>
+                <li><a href="#about" class="menu-link">Despre</a></li>
+                <li><a href="#contact" class="menu-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero-card">
+                <h1 class="hero-title">Albumul meu frumos</h1>
+                <p class="hero-sub">O selecție de fotografii aranjate cu grijă — folosește butoanele pentru a comuta.</p>
+                <a href="#album" class="cta">Vezi Albumul</a>
+            </div>
+            <div class="hero-deco"></div>
+        </section>
+
+        <section id="album" class="album-section">
+            <div class="album-card">
+                <div class="viewer">
+                    <button id="prevBtn" class="nav-btn prev">←</button>
+                    <div class="image-wrap">
+                        <img id="mainImage" src="" alt="">
+                        <div id="caption" class="caption">
+                            <div id="captionTitle" class="caption-title"></div>
+                            <div id="captionYear" class="caption-year"></div>
+                        </div>
+                    </div>
+                    <button id="nextBtn" class="nav-btn next">→</button>
+                </div>
+
+                <div id="thumbnails" class="thumbnails"></div>
+            </div>
+        </section>
+
+        <section id="about" class="info">
+            <h2>Despre acest album</h2>
+            <p>Acest album este un exemplu stilizat. Pozele sunt preluate din surse demo și aranjate cu o interfață prietenoasă.</p>
+        </section>
+    </main>
+
+    <footer class="footer">© 2025 — Album creat cu grijă</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
